@@ -1,0 +1,60 @@
+2026-12-02 11:47:24,518 : INFO : root : Loading config.
+2026-12-02 11:47:24,518 : INFO : root : Raw command line: -xtb
+2026-12-02 11:47:24,567 : INFO : ConfigProcessor : Config spec file cache created: C:\Users\patkn\AppData\Local\Temp\config_spec.mpf_cache
+2026-12-02 11:47:24,567 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2026-12-02 11:47:24,567 : INFO : ConfigProcessor : Loading config from file D:\mpf\Lib\site-packages\mpf\mpfconfig.yaml.
+2026-12-02 11:47:24,581 : INFO : ConfigProcessor : Loading config: D:\mpf\Lib\site-packages\mpf\mpfconfig.yaml
+2026-12-02 11:47:24,582 : INFO : ConfigProcessor : Loading config from file D:\moon_knight\config\config.yaml.
+2026-12-02 11:47:24,607 : INFO : ConfigProcessor : Loading config: D:\moon_knight\config\config.yaml
+2026-12-02 11:47:24,609 : INFO : ConfigProcessor : Config file cache created: C:\Users\patkn\AppData\Local\Temp\05f3945700df4c5c03f77400aac5f62c.mpf_cache
+2026-12-02 11:47:24,989 : INFO : ConfigProcessor : Loading config from file D:\mpf\Lib\site-packages\mpf\modes\attract\config\attract.yaml.
+2026-12-02 11:47:25,002 : INFO : ConfigProcessor : Loading config: D:\mpf\Lib\site-packages\mpf\modes\attract\config\attract.yaml
+2026-12-02 11:47:25,002 : INFO : ConfigProcessor : Loading config from file D:\moon_knight\modes\attract\config\attract.yaml.
+2026-12-02 11:47:25,014 : INFO : ConfigProcessor : Loading config: D:\moon_knight\modes\attract\config\attract.yaml
+2026-12-02 11:47:25,015 : INFO : ConfigProcessor : Config file cache created: C:\Users\patkn\AppData\Local\Temp\f23ae60679b87e9834fea77b5bff46c7.mpf_cache
+2026-12-02 11:47:25,015 : INFO : ConfigProcessor : Loading config from file D:\mpf\Lib\site-packages\mpf\modes\game\config\game.yaml.
+2026-12-02 11:47:25,027 : INFO : ConfigProcessor : Loading config: D:\mpf\Lib\site-packages\mpf\modes\game\config\game.yaml
+2026-12-02 11:47:25,028 : INFO : ConfigProcessor : Config file cache created: C:\Users\patkn\AppData\Local\Temp\d50111ceaeec1a91821482c6bd1d133f.mpf_cache
+2026-12-02 11:47:25,029 : INFO : ConfigProcessor : Loading config from cache: C:\Users\patkn\AppData\Local\Temp\f23ae60679b87e9834fea77b5bff46c7.mpf_cache
+2026-12-02 11:47:25,052 : INFO : ConfigProcessor : Loading config from file D:\moon_knight\modes\base\config\base.yaml.
+2026-12-02 11:47:25,066 : INFO : ConfigProcessor : Loading config: D:\moon_knight\modes\base\config\base.yaml
+2026-12-02 11:47:25,068 : INFO : ConfigProcessor : Config file cache created: C:\Users\patkn\AppData\Local\Temp\5249fdc5fb3628eff867f7fc8ffcde65.mpf_cache
+2026-12-02 11:47:25,068 : INFO : Machine : Mission Pinball Framework Core Engine v0.81.0
+2026-12-02 11:47:25,068 : INFO : Machine : Command line arguments: {'no_load_cache': False, 'create_config_cache': True, 'bcp': False, 'configfile': ['config.yaml'], 'echo_args': True, 'force_assets_load': False, 'platform_integration_test': False, 'jsonlogging': False, 'logfile': 'logs\\2026-12-02-11-47-24-mpf-DESKTOP-VIO4BU0.log', 'pause': False, 'production': False, 'text_ui': False, 'loglevel': 15, 'consoleloglevel': 20, 'force_platform': 'virtual', 'syslog_address': None, 'full_logfile_path': 'D:\\moon_knight\\logs\\2026-12-02-11-47-24-mpf-DESKTOP-VIO4BU0.log'}
+2026-12-02 11:47:25,068 : INFO : Machine : MPF path: D:\mpf\Lib\site-packages\mpf
+2026-12-02 11:47:25,068 : INFO : Machine : Machine path: D:\moon_knight
+2026-12-02 11:47:25,069 : INFO : Machine : Platform: win32
+2026-12-02 11:47:25,069 : INFO : Machine : Python executable location: D:\mpf\Scripts\python.exe
+2026-12-02 11:47:25,069 : INFO : Machine : Python version: 3.12.7 (64-bit)
+2026-12-02 11:47:25,070 : INFO : Machine : Initializing MPF...
+2026-12-02 11:47:25,482 : INFO : EventManager : Event: ======'machine_var_credits_string'====== Args={'value': 'FREE PLAY', 'prev_value': None, 'change': True}
+2026-12-02 11:47:25,518 : INFO : EventManager : Event: ======'machine_var_master_volume'====== Args={'value': 0.5, 'prev_value': None, 'change': True}
+2026-12-02 11:47:25,518 : INFO : EventManager : Event: ======'machine_var_mpf_version'====== Args={'value': 'Mission Pinball Framework v0.81.0', 'prev_value': None, 'change': True}
+2026-12-02 11:47:25,518 : INFO : EventManager : Event: ======'machine_var_mpf_extended_version'====== Args={'value': 'Mission Pinball Framework v0.81.0, Config version:6, Show version: 6, BCP version:1.1', 'prev_value': None, 'change': True}
+2026-12-02 11:47:25,519 : INFO : EventManager : Event: ======'machine_var_python_version'====== Args={'value': '3.12.7', 'prev_value': None, 'change': True}
+2026-12-02 11:47:25,618 : INFO : EventManager : Event: ======'machine_var_platform'====== Args={'value': 'Windows-11-10.0.26300-SP0', 'prev_value': None, 'change': True}
+2026-12-02 11:47:25,618 : INFO : EventManager : Event: ======'machine_var_platform_system'====== Args={'value': 'Windows', 'prev_value': None, 'change': True}
+2026-12-02 11:47:25,618 : INFO : EventManager : Event: ======'machine_var_platform_release'====== Args={'value': '11', 'prev_value': None, 'change': True}
+2026-12-02 11:47:25,618 : INFO : EventManager : Event: ======'machine_var_platform_version'====== Args={'value': '10.0.26300', 'prev_value': None, 'change': True}
+2026-12-02 11:47:25,618 : INFO : EventManager : Event: ======'machine_var_platform_machine'====== Args={'value': 'AMD64', 'prev_value': None, 'change': True}
+2026-12-02 11:47:25,618 : INFO : EventManager : Event: ======'machine_var_log_file_path'====== Args={'value': 'D:\\moon_knight\\logs\\2026-12-02-11-47-24-mpf-DESKTOP-VIO4BU0.log', 'prev_value': None, 'change': True}
+2026-12-02 11:47:25,618 : INFO : EventManager : Event: ======'init_phase_1'====== Args={}
+2026-12-02 11:47:25,634 : INFO : EventManager : Event: ======'init_phase_2'====== Args={}
+2026-12-02 11:47:25,643 : INFO : EventManager : Event: ======'init_phase_3'====== Args={}
+2026-12-02 11:47:25,644 : INFO : EventManager : Event: ======'init_phase_4'====== Args={}
+2026-12-02 11:47:25,645 : INFO : EventManager : Event: ======'machine_var_audits_events_game_ended'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-02 11:47:25,645 : INFO : EventManager : Event: ======'machine_var_audits_events_game_started'====== Args={'value': 0, 'prev_value': None, 'change': True}
+2026-12-02 11:47:25,645 : INFO : EventManager : Event: ======'machine_var_audits_player_score'====== Args={'value': {'top': [], 'average': 0, 'total': 0}, 'prev_value': None, 'change': True}
+2026-12-02 11:47:25,645 : INFO : EventManager : Event: ======'init_phase_5'====== Args={}
+2026-12-02 11:47:25,645 : INFO : EventManager : Event: ======'init_done'====== Args={}
+2026-12-02 11:47:25,645 : INFO : EventManager : Event: ======'machine_reset_phase_1'====== Args={}
+2026-12-02 11:47:25,646 : INFO : EventManager : Event: ======'machine_reset_phase_2'====== Args={}
+2026-12-02 11:47:25,646 : INFO : EventManager : Event: ======'machine_reset_phase_3'====== Args={}
+2026-12-02 11:47:25,646 : INFO : EventManager : Event: ======'reset_complete'====== Args={}
+2026-12-02 11:47:25,646 : INFO : EventManager : Event: ======'mode_attract_will_start'====== Args={}
+2026-12-02 11:47:25,646 : INFO : EventManager : Event: ======'mode_attract_starting'====== Args={}
+2026-12-02 11:47:25,646 : INFO : Mode.attract : Started. Priority: 10
+2026-12-02 11:47:25,646 : INFO : EventManager : Event: ======'modes_active_modes_changed'====== Args={}
+2026-12-02 11:47:25,646 : INFO : EventManager : Event: ======'mode_attract_started'====== Args={}
+2026-12-02 11:47:25,646 : INFO : EventManager : Event: ======'collecting_balls_complete'====== Args={}
+2026-12-02 11:47:25,646 : INFO : Machine : Starting the main run loop with active modes: [<Mode.attract>]

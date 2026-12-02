@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://qnxwyjg3616s"]
+
+[ext_resource type="Script" uid="uid://dru3usokwlhd3" path="res://config/addons/mpf-gmc/classes/mpf_slide.gd" id="1_6wcql"]
+
+[node name="Attract" type="Control" unique_id=390700610]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_6wcql")
+metadata/_custom_type_script = "uid://dru3usokwlhd3"
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=580147729]
+layout_mode = 0
+offset_right = 1280.0
+offset_bottom = 1024.0
+color = Color(0.15686275, 0.101960786, 0.6862745, 1)
+
+[node name="Label" type="Label" parent="ColorRect" unique_id=406701746]
+layout_mode = 0
+offset_left = 22.0
+offset_top = 399.0
+offset_right = 1279.0
+offset_bottom = 727.0
+theme_override_font_sizes/font_size = 90
+text = "Moon Knight
+Issue 10"
+horizontal_alignment = 1
+vertical_alignment = 1
